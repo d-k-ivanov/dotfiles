@@ -49,14 +49,15 @@
 # # Just for example:
 # resize-overlay-duration = 4s 200ms
 
-# quit-after-last-window-closed=false
-initial-window=false
+# # # quit-after-last-window-closed=false
+# initial-window=false
 # window-decoration=none
 
 scrollback-limit = 100000
 
 # Quick Terminal (AKA Quake-mode)
-keybind = global:cmd+backquote=toggle_quick_terminal
+# keybind = global:cmd+backquote=toggle_quick_terminal
+keybind = global:F12=toggle_quick_terminal
 quick-terminal-size = 96.5%,100%
 quick-terminal-position = bottom
 quick-terminal-screen=mouse
