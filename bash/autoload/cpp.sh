@@ -6,6 +6,51 @@ export GCC_COLORS='error=01;31:warning=01;35:note=01;36:caret=01;32:locus=01:quo
 # export CMAKE_GENERATOR="Ninja Multi-Config"
 # export CMAKE_DEFAULT_BUILD_TYPE=Release
 
+function setup-update-alternatives()
+{
+    # Clear existing GCC alternatives
+    sudo update-alternatives --remove-all gcc 2>/dev/null || true
+    sudo update-alternatives --remove-all g++ 2>/dev/null || true
+
+    # add GCC 10
+    if [[ -x "$(command -v gcc-10)" ]]; then
+        sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 110 --slave /usr/bin/g++ g++ /usr/bin/g++-10
+    fi
+    # add GCC 11
+    if [[ -x "$(command -v gcc-11)" ]]; then
+        sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-11 110 --slave /usr/bin/g++ g++ /usr/bin/g++-11
+    fi
+    # add GCC 12
+    if [[ -x "$(command -v gcc-12)" ]]; then
+        sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-12 120 --slave /usr/bin/g++ g++ /usr/bin/g++-12
+    fi
+    # add GCC 13
+    if [[ -x "$(command -v gcc-13)" ]]; then
+        sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-13 130 --slave /usr/bin/g++ g++ /usr/bin/g++-13
+    fi
+    # add GCC 14
+    if [[ -x "$(command -v gcc-14)" ]]; then
+        sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-14 140 --slave /usr/bin/g++ g++ /usr/bin/g++-14
+    fi
+    # add GCC 15
+    if [[ -x "$(command -v gcc-15)" ]]; then
+        sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-15 150 --slave /usr/bin/g++ g++ /usr/bin/g++-15
+    fi
+    # add GCC 16
+    if [[ -x "$(command -v gcc-16)" ]]; then
+        sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-16 160 --slave /usr/bin/g++ g++ /usr/bin/g++-16
+    fi
+    # add GCC 17
+    if [[ -x "$(command -v gcc-17)" ]]; then
+        sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-17 170 --slave /usr/bin/g++ g++ /usr/bin/g++-17
+    fi
+}
+
+function select-gcc()
+{
+    sudo update-alternatives --config gcc
+}
+
 function use-gcc()
 {
     export CC=gcc
