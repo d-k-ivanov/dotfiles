@@ -115,3 +115,19 @@ if [[ -f "${HOME}/miniforge3/bin/conda" ]]; then
     fi
     unset __conda_setup
 fi
+
+function uv-install()
+{
+    curl -LsSf https://astral.sh/uv/install.sh | sh
+}
+
+function uv-remove()
+{
+    # Remove all data that uv has stored
+    uv cache clean
+    rm -r "$(uv python dir)"
+    rm -r "$(uv tool dir)"
+    # Remove binaries
+    rm ~/.local/bin/uv ~/.local/bin/uvx
+}
+
