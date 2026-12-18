@@ -7,7 +7,11 @@ function idea() {
     local dir
     dir="${*:-./}"
 
-    if [[ -f "/usr/bin/idea" ]]; then
+    if [[ -f "${HOME}/.local/bin/idea" ]]; then
+        nohup "${HOME}/.local/bin/idea" "$dir" >/dev/null 2>&1 &
+    elif [[ -f "${HOME}/.local/share/JetBrains/Toolbox/scripts/idea" ]]; then
+        nohup "${HOME}/.local/share/JetBrains/Toolbox/scripts/idea" "$dir" >/dev/null 2>&1 &
+    elif [[ -f "/usr/bin/idea" ]]; then
         nohup /usr/bin/idea "$dir" >/dev/null 2>&1 &
     elif [[ -f "/opt/intellij-idea-ultimate/bin/idea" ]]; then
         nohup /opt/intellij-idea-ultimate/bin/idea "$dir" >/dev/null 2>&1 &
@@ -23,7 +27,11 @@ function clion() {
     local dir
     dir="${*:-./}"
 
-    if [[ -f "/usr/bin/clion" ]]; then
+    if [[ -f "${HOME}/.local/bin/clion" ]]; then
+        nohup ${HOME}/.local/bin/clion" "$dir" >/dev/null 2>&1 &
+    elif [[ -f "${HOME}/.local/share/JetBrains/Toolbox/scripts/clion" ]]; then
+        nohup ${HOME}/.local/share/JetBrains/Toolbox/scripts/clion "$dir" >/dev/null 2>&1 &
+    elif [[ -f "/usr/bin/clion" ]]; then
         nohup /usr/bin/clion "$dir" >/dev/null 2>&1 &
     elif [[ -f "/opt/clion/bin/clion" ]]; then
         nohup /opt/clion/bin/clion "$dir" >/dev/null 2>&1 &
