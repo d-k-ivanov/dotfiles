@@ -28,7 +28,7 @@ function clion() {
     dir="${*:-./}"
 
     if [[ -f "${HOME}/.local/bin/clion" ]]; then
-        nohup ${HOME}/.local/bin/clion" "$dir" >/dev/null 2>&1 &
+        nohup "${HOME}/.local/bin/clion" "$dir" >/dev/null 2>&1 &
     elif [[ -f "${HOME}/.local/share/JetBrains/Toolbox/scripts/clion" ]]; then
         nohup ${HOME}/.local/share/JetBrains/Toolbox/scripts/clion "$dir" >/dev/null 2>&1 &
     elif [[ -f "/usr/bin/clion" ]]; then
