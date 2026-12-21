@@ -659,7 +659,7 @@ function Install-ChocolateyPackages-Min()
     }
 
     # Accept SysInternals EULA
-    New-Item -Path "HKCU:\Software\Sysinternals" -Name "EulaAccepted" -Value 1 -PropertyType DWORD -Force | Out-Null
+    New-Item -Path "HKCU:\Software\Sysinternals" -Name "EulaAccepted" -Value 1 -Type DWORD -Force | Out-Null
 }
 
 # ==============================================================================================================
