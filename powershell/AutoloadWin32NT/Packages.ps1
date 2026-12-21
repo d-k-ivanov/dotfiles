@@ -174,7 +174,7 @@ function Install-ChocolateyPackages()
 
         # Browsers
         "firefox"                           # Mozilla Firefox web browser
-        "googlechrome"                      # Google Chrome web browser
+        # "googlechrome"                      # Google Chrome web browser
         # "palemoon"                        # Lightweight Firefox-based web browser
         "tor-browser"                       # Tor Browser for anonymous web browsing
 
@@ -260,11 +260,11 @@ function Install-ChocolateyPackages()
         "Ghostscript.app"                   # Ghostscript PostScript and PDF interpreter
         "libreoffice-fresh"                 # LibreOffice suite
         "naps2"                             # NAPS2 (Not Another PDF Scanner 2)
-        "pdf24"                             # PDF24 Creator
+        # "pdf24"                           # PDF24 Creator
         "pdfsam"                            # PDF Split and Merge Basic
         # "qtranslate"                      # QTranslate language translator. Download from: https://quest-app.appspot.com/
         "sumatrapdf.install"                # SumatraPDF document viewer
-        "thunderbird"                       # Mozilla Thunderbird email client
+        # "thunderbird"                       # Mozilla Thunderbird email client
         # "windjview"                       # DjVu document viewer
         "xpdf-utils"                        # Xpdf command-line PDF toolset
 
@@ -295,7 +295,7 @@ function Install-ChocolateyPackages()
         # "ftpdmin"                         # FTP server administration tool
         "gh"                                # GitHub CLI tool
         # "eksctl"                          # Amazon EKS CLI tool
-        "headlamp"                          # Kubernetes dashboard
+        # "headlamp"                        # Kubernetes dashboard
         "k9s"                               # K9s - Kubernetes CLI to manage clusters
         # "kubergrunt"                      # Kubernetes cluster management tool
         "kubernetes-cli"                    # kubectl - Kubernetes command-line tool
@@ -322,7 +322,7 @@ function Install-ChocolateyPackages()
         # "vagrant-manager"                 # Vagrant Manager GUI
         "vcxsrv"                            # X server for Windows
         "winscp.install"                    # WinSCP SFTP and FTP client
-        "x2go"                              # X2Go remote desktop software
+        # "x2go"                            # X2Go remote desktop software
 
         # Networking:
         "bind-toolsonly"                    # BIND DNS tools
@@ -331,7 +331,7 @@ function Install-ChocolateyPackages()
         "openssh"                           # OpenSSH client and server
         "openssl.light"                     # OpenSSL toolkit
         # "openconnect-gui"                 # OpenConnect GUI client
-        "openvpn"                           # OpenVPN client
+        # "openvpn"                         # OpenVPN client
         # "tapwindows"                      # TAP-Windows driver for VPN clients
         # "tftpd32"                         # TFTP server and client
         # "wifiinfoview"                    # Wireless network information viewer
