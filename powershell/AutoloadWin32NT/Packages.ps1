@@ -468,7 +468,7 @@ function Install-ChocolateyPackages()
         "logisim-evolution"                 # Digital logic circuit simulator
 
         # Math
-        "coq --ignore-checksums"            # Coq proof assistant
+        "coq"            # Coq proof assistant
         "free42"                            # Free42 HP-42S calculator simulator
         "gnuplot"                           # Gnuplot graphing utility
         "maxima"                            # Maxima computer algebra system
@@ -529,7 +529,7 @@ function Install-ChocolateyPackages()
 
     foreach ($package in $packages)
     {
-        choco install $package -y
+        choco install -y --ignore-checksums $package
     }
 
     # Post-Install:
